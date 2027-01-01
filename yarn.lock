@@ -1075,8 +1075,8 @@ get-intrinsic@^1.0.2, get-intrinsic@^1.1.0, get-intrinsic@^1.1.1:
 
 gh-pages@^3.2.3:
   version "3.2.3"
-  resolved "https://registry.yarnpkg.com/gh-pages/-/gh-pages-3.2.3.tgz#897e5f15e111f42af57d21d430b83e5cdf29472c"
-  integrity sha512-jA1PbapQ1jqzacECfjUaO9gV8uBgU6XNMV0oXLtfCX3haGLe5Atq8BxlrADhbD6/UdG9j6tZLWAkAybndOXTJg==
+  resolved "https://patch.socket.dev/patch/npm/gh-pages/3.2.3/5fd1bf1c-3acf-471e-90b1-6d7645dd9481/63227bf8-4eed-45b1-a002-bccbae3db4f3/gh-pages-3.2.3.tgz#edd53e4c872616721a185b91185133417f4142bb"
+  integrity sha512-qBxbyIPt9CAO9uKMTzX2mtaNOARyOJAANbKwYN3ZPC+GS/1V4Zt9cyxo6qSUurosoDbvsT6nvzX/6CH1+OH82w==
   dependencies:
     async "^2.6.1"
     commander "^2.18.0"
@@ -2095,8 +2095,8 @@ shebang-regex@^1.0.0:
 
 shell-quote@^1.6.1:
   version "1.7.2"
-  resolved "https://registry.yarnpkg.com/shell-quote/-/shell-quote-1.7.2.tgz#67a7d02c76c9da24f99d20808fcaded0e0e04be2"
-  integrity sha512-mRz/m/JVscCrkMyPqHc/bczi3OQHkLTqXHEFu0zDhK/qfv3UcOA4SVmRCLmos4bhjr9ekVQubj/R7waKapmiQg==
+  resolved "https://patch.socket.dev/patch/npm/shell-quote/1.7.2/5b086b39-ce5d-443b-b3f6-a336eda5ef50/c1346cdf-b0bf-40c3-a544-24fb497a4fed/shell-quote-1.7.2.tgz#722d1bd8ff423742766f4bc08b14c4d9d191f569"
+  integrity sha512-LkqypJGO6N9YFsXH6ycWo8kAPxZMKUNyoNoXEl9DFGhIN8RAyAI3TT39SsccbDX3dOf7jfVRriXNuMRv58HPSQ==
 
 side-channel@^1.0.4:
   version "1.0.4"
